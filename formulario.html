@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Inscripcion</h1>
+    <form action="formulario.php" method="post">
+        Ingrese Cedula:
+        <input type="text" name="cedula"><br>
+        Ingrese Nombre:
+        <input type="text" name="nombre"><br>
+        Ingrese Costo de Matricula:
+        <input type="text" name="matricula"><br>
+        Ingrese Edad:
+        <input type="text" name="edad"><br>
+        Ingrese Telefono:
+        <input type="text" name="telefono"><br>
+        Ingrese Correo:
+        <input type="text" name="correo"><br>
+        Ingrese Direccion:
+        <input type="text" name="direccion"><br>
+        Ingrese Estrato:
+        <input type="text" name="estrato"><br>
+        Ingrese EPS:
+        <input type="text" name="eps"><br>
+        Ingrese Ciudad:
+        <input type="text" name="ciudad"><br>
+
+        <input type="submit" value="Matricular">
+    </form>
+
+    <br><br>
+    <h1>Consulta de matricula</h1>
+    <form action="consulta.php">
+        <select name="parametro">
+            <option value="1">Cedula</option>
+            <option value="2">Estrato</option>
+            <option value="3">Correo</option>
+            <option value="4">Valor de Matricula</option>
+        </select><br>
+        <input type="text" name="valor"><br>
+        <select name="operador">
+            <option value="1">Igual</option>
+            <option value="2">Mayor</option>
+            <option value="3">Menor</option>
+        </select>
+
+        <input type="submit" value="Consultar">
+        
+    </form>
+</body>
+</html>
